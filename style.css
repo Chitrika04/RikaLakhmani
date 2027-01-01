@@ -258,8 +258,8 @@ img {
 }
 
 .hero-portrait {
-  width: 175px;
-  height: 225px;
+  width: 280px;
+  height: 396px;
   object-fit: cover;
   border-radius: var(--radius-lg);
   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
